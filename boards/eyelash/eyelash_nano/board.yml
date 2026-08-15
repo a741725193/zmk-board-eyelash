@@ -3,8 +3,6 @@ board:
   vendor: eyelash
   socs:
     - name: nrf52840
-      variants:
-        - name: zmk
   revision:
     format: major.minor.patch
     default: 1.0.0
